@@ -12,7 +12,10 @@ Vienkārša Python programma filmu un datorspēļu pierakstīšanai.
         3.Kļūdu pārbaude un brīdinājumi
 
 ## Kā palaist?
-TODO: pievieno īsu lietotāja ceļvedi.
+1.Atver VSC
+2.Izveido jaunu .py failu
+3.Ielīme kodu
+4.spied run
 
 ## MI rīku izmantošana
 TODO: norādi, kam izmantoji MI rīkus projekta gaitā.
