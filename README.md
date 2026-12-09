@@ -18,7 +18,7 @@ Vienkārša Python programma filmu un datorspēļu pierakstīšanai.
 4.spied run
 
 ## MI rīku izmantošana
-TODO: norādi, kam izmantoji MI rīkus projekta gaitā.
+izmantoju MI lai padarītu formātu skaistāku un vieglāk saprotamu.
 
 ## Licence
 Nav norādīta.
